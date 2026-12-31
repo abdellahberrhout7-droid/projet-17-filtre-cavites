@@ -71,6 +71,20 @@ py -3 scripts/generer_rapports_membres.py
 Dépendances : `numpy`, `matplotlib`, `pandas`, `streamlit`, `reportlab`, `python-pptx`, `pypdf`, `Pillow`
 (aucune dépendance à `scipy` ni `scikit-rf` : les optimisations sont implémentées en NumPy pur).
 
+## Déploiement Streamlit
+
+GitHub Pages ne peut pas exécuter une application Streamlit. Pour publier l'interface interactive
+avec le même comportement que `http://localhost:8501`, utilisez Streamlit Community Cloud :
+
+1. Ouvrez <https://share.streamlit.io/>.
+2. Connectez-vous avec votre compte GitHub.
+3. Cliquez sur **Create app**.
+4. Sélectionnez le dépôt `abdellahberrhout7-droid/projet-17-filtre-cavites`,
+   la branche `main` et le fichier principal `app.py`.
+5. Cliquez sur **Deploy**.
+
+Streamlit fournira ensuite une URL publique permanente pour l'application.
+
 ## Modèles et résultats clés
 
 1. **Circuit à résonateurs couplés (synthèse exacte de Chebyshev)** — configuration retenue :
