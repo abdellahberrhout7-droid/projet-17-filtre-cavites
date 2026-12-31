@@ -1,0 +1,6 @@
+Critère,Objectif,Circuit équivalent,Iris + cavités (cuivre),Statut
+Fréquence centrale f₀,10 GHz,10.004 GHz,10.010 GHz,✅
+Bande passante à −3 dB,500 MHz,496 MHz,516 MHz,✅
+Pertes d'insertion (bande utile),< 1 dB,0.457 dB,0.769 dB,✅
+Réjection à 9 GHz,> 30 dB,73.8 dB,73.7 dB,✅
+Réjection à 11 GHz,> 30 dB,69.4 dB,57.1 dB,✅

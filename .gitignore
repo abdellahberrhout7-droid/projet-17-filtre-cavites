@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environnements
+.venv/
+venv/
+env/
+
+# Outils / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Streamlit local
+.streamlit/secrets.toml
